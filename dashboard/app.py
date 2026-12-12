@@ -26,7 +26,7 @@ st.subheader("Dataset Overview")
 col1, col2, col3, col4 = st.columns(4)
 
 col1.metric("Observations", f"{len(df):,}")
-col2.metric("Markets", df["mkt_name"].nunique())
+col2.metric("Markets", df["market"].nunique())
 col3.metric("Commodities", df["commodity"].nunique())
 col4.metric("Food Categories", df["category"].nunique())
 
