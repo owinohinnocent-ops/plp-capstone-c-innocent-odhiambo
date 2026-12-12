@@ -1,0 +1,1 @@
+-- SQL queries for the Kenya Food Prices Capstone Project
