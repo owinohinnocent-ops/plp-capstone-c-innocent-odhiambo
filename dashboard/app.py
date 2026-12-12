@@ -74,7 +74,7 @@ st.subheader("Average Prices by Market")
 
 if not filtered.empty:
     market_prices = (
-        filtered.groupby("mkt_name")["price"]
+        filtered.groupby("market")["price"]
         .median()
         .sort_values(ascending=False)
         .head(15)
